@@ -1,3 +1,5 @@
+#![windows_subsystem = "windows"]
+
 //! LightRec UI (egui). Draws the window and animations, and drives the recording engine.
 
 #[macro_use]
