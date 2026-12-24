@@ -1,11 +1,13 @@
 [package]
-name = "lightrec-ui"
-version = "0.2.0"
+name = "lightrec-app"
+version = "0.3.0"
 edition = "2021"
 
 [dependencies]
-eframe = "0.29"
-egui_extras = { version = "0.29", default-features = false, features = ["svg"] }
+tao = "0.30"
+wry = "0.47"
+window-vibrancy = "0.5"
+serde_json = "1"
 [dependencies.windows]
 version = "0.58"
 features = [
@@ -46,3 +48,4 @@ opt-level = 3
 lto = "fat"
 codegen-units = 1
 strip = true
+panic = "abort"
