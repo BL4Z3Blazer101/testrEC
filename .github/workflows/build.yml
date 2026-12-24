@@ -1,4 +1,4 @@
-name: Build LightRec UI
+name: Build LightRec
 
 on:
   push:
@@ -14,5 +14,5 @@ jobs:
       - run: cargo build --release
       - uses: actions/upload-artifact@v4
         with:
-          name: lightrec-ui-exe
-          path: target/release/lightrec-ui.exe
+          name: lightrec-exe
+          path: target/release/lightrec-app.exe
